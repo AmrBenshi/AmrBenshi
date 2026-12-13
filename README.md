@@ -30,11 +30,21 @@ I'm a software engineer focused on full-stack web development, maintainable appl
 
 **Backend & data**
 
-Node.js · Python · REST APIs · SQLite · Appwrite
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=flat-square&logo=appwrite&logoColor=white)
 
 **Tools & practices**
 
-Git · GitHub · Vite · Responsive design · API integration · Form validation · Component-based development
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-475569?style=flat-square)
+![API Integration](https://img.shields.io/badge/API_Integration-475569?style=flat-square)
+![Form Validation](https://img.shields.io/badge/Form_Validation-475569?style=flat-square)
+![Component-based Development](https://img.shields.io/badge/Component--based_Development-475569?style=flat-square)
 
 ## Featured projects
 
