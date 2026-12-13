@@ -1,16 +1,64 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Amr Benshi</h1>
+<p align="center"><strong>Software Engineer · Full Stack Developer</strong></p>
+<p align="center">Web applications, business dashboards, and practical software solutions.</p>
 
-<!--
-**AmrBenshi/AmrBenshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://amr-benshi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/amrbenshi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software engineer focused on full-stack web development, maintainable applications, and intuitive user experiences. My work includes business dashboards, web applications, systems analysis, and applied AI projects.
+
+- Building responsive web applications with React, Next.js, and TypeScript.
+- Interested in backend integration, software architecture, and distributed web systems.
+- Pursuing a master's degree in Web Science.
+- Open to software engineering opportunities and project collaborations.
+
+## Technical stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+
+**Backend & data**
+
+Node.js · Python · REST APIs · SQLite · Appwrite
+
+**Tools & practices**
+
+Git · GitHub · Vite · Responsive design · API integration · Form validation · Component-based development
+
+## Featured public projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [CarePulse](https://github.com/AmrBenshi/care-pulse) | Healthcare appointment-management demo with patient and admin workflows | Next.js, TypeScript, Appwrite |
+| [QR Invoice App](https://github.com/AmrBenshi/qr-invoice-app) | Generate and export QR codes from structured invoice data | React, Vite, qrcode.react |
+| [NextLevel Foodies](https://github.com/AmrBenshi/NextLevel-Foodies) | Recipe-sharing application with server actions and local persistence | Next.js, SQLite |
+| [3D Portfolio](https://github.com/AmrBenshi/3D-Portfolio) | Interactive 3D portfolio experiment with animated sections | React, Three.js, Framer Motion |
+| [Little Lemon](https://github.com/AmrBenshi/little-lemon) | Restaurant website and table-booking capstone demo | React, React Router |
+| [Brainwave](https://github.com/AmrBenshi/brainwave) | AI-product landing page frontend demonstration | React, Tailwind CSS, Vite |
+
+## Professional portfolio
+
+Explore my broader project experience, including business dashboards, full-stack applications, and applied AI work, on my [personal portfolio](https://amr-benshi.vercel.app/).
+
+Some professional projects are not available as public source code. The portfolio provides additional context without requiring access to private repositories.
+
+## Current focus
+
+- Building reliable, maintainable full-stack applications.
+- Improving software design, testing, and deployment practices.
+- Exploring distributed web systems and applied AI.
+
+## Let's connect
+
+[Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi) · [GitHub](https://github.com/AmrBenshi)
