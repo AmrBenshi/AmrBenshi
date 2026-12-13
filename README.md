@@ -36,7 +36,20 @@ Node.js · Python · REST APIs · SQLite · Appwrite
 
 Git · GitHub · Vite · Responsive design · API integration · Form validation · Component-based development
 
-## Featured public projects
+## Featured projects
+
+A selection of my professional, academic, and independent software engineering projects. Private source code is not shared; portfolio case studies and live previews are linked where available.
+
+| Project | Description & contribution | Access |
+| --- | --- | --- |
+| **BieneB — Admin & Merchant Dashboards** (2025–2026) | Designed and developed the administration dashboard and developed the merchant dashboard for a loyalty platform. Features include store, plan, role and subscription management, loyalty cards, gifts, and analytics. **Role:** UI/UX Designer & React.js Developer. | Private repositories · [Admin case study](https://amr-benshi.vercel.app/projects/bieneb-admin) · [Merchant case study](https://amr-benshi.vercel.app/projects/bieneb-merchant) |
+| **Al Zahraa Group — E-commerce Web App & Admin Dashboard** (2026) | Currently building a bilingual, multi-company e-commerce platform and its administration dashboard using Next.js and TypeScript. The applications support product catalogs, retail and wholesale workflows, offers, and role-based administration. | In development · Private repositories |
+| **WeCare — Medical-Care Platform** (2024) | University project serving four user groups: patients, doctors, pharmacies, and laboratories. | University project · [Case study](https://amr-benshi.vercel.app/projects/wecare) |
+| **SmartVision AI — Image Captioning** (2025) | Graduation project: trained an image-captioning model using Vision Transformer, GPT-2, and the COCO dataset, then integrated it into a React application with text-to-speech. | Graduation project · [Case study](https://amr-benshi.vercel.app/projects/smartvision-ai-image-captioning) |
+| **Taskly — Task Management Application** (2026) | Full-stack task-management application with reminders and a Kanban board. **Role:** Full-Stack Software Engineer & Next.js Developer. | Private repositories · [Case study](https://amr-benshi.vercel.app/projects/taskly) · [Live demo](https://taskly-sy.vercel.app/) |
+| **Al Raha Motors** (2023) | Automotive company landing page developed for a UAE-based business using vanilla JavaScript. | [Case study](https://amr-benshi.vercel.app/projects/al-raha-motors) · [Live demo](https://alrahamotors.netlify.app/) |
+
+## Additional public projects
 
 | Project | Description | Technologies |
 | --- | --- | --- |
